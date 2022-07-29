@@ -40,3 +40,5 @@ logs/
 target/
 
 db.sql
+config.bat
+node_modules
